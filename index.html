@@ -6,174 +6,591 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>EditoCreation | Create. Design. Inspire.</title>
-<meta name="description" content="EditoCreation - Your creative space for creator tools, premium templates and digital resources.">
+<meta name="description" content="EditoCreation - Premium creator tools, templates and digital resources.">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#fff;color:#171717}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #eee}
-.logo{font-size:25px;font-weight:900;letter-spacing:-1px}
-.logo span{color:#ff6b24}
-nav a{color:#333;text-decoration:none;margin:0 12px;font-size:14px}
-.btn{background:#ff6b24;color:white!important;padding:12px 19px;border-radius:8px;text-decoration:none;font-weight:bold;border:0}
-.hero{text-align:center;padding:95px 20px 80px;background:#fafafa}
-.tag{color:#ff6b24;font-weight:bold;font-size:13px;letter-spacing:2px}
-h1{font-size:clamp(38px,7vw,68px);margin:22px 0;letter-spacing:-2px}
-h1 span{color:#ff6b24}
-.hero p{color:#666;font-size:17px;line-height:1.7;max-width:600px;margin:0 auto 30px}
-.section{padding:65px 7%}
-.section h2{text-align:center;font-size:32px;margin-bottom:12px}
-.sub{text-align:center;color:#777;margin-bottom:38px}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{border:1px solid #eee;border-radius:14px;padding:25px;background:white}
-.card .emoji{font-size:32px}
-.card h3{margin:15px 0 9px}
-.card p{color:#777;line-height:1.6;font-size:14px}
-.pricing{background:#fafafa}
-.price{font-size:32px;font-weight:bold;margin:15px 0}
-footer{text-align:center;background:#171717;color:white;padding:30px}
-footer p{color:#aaa;margin-top:10px;font-size:13px}
-@media(max-width:600px){
-nav{padding:0 4%}
-nav a{margin:0 4px;font-size:12px}
-.logo{font-size:20px}
-.hero{padding:70px 15px}
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:Arial,Helvetica,sans-serif;
+ background:#fff;
+ color:#171717;
+ overflow-x:hidden;
+}
+
+:root{
+ --orange:#ff6b24;
+ --dark:#171717;
+ --gray:#777;
+ --light:#fafafa;
+ --border:#eeeeee;
+}
+
+nav{
+ height:76px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ padding:0 7%;
+ background:#fff;
+ border-bottom:1px solid var(--border);
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+
+.logo{
+ font-size:24px;
+ font-weight:900;
+ letter-spacing:-1px;
+}
+
+.logo span{color:var(--orange)}
+
+.nav-links{
+ display:flex;
+ align-items:center;
+ gap:28px;
+}
+
+.nav-links a{
+ text-decoration:none;
+ color:#333;
+ font-size:14px;
+ font-weight:600;
+ transition:.2s;
+}
+
+.nav-links a:hover{color:var(--orange)}
+
+.nav-btn{
+ background:var(--orange);
+ color:white!important;
+ padding:12px 20px;
+ border-radius:8px;
+}
+
+.hero{
+ text-align:center;
+ padding:110px 20px 100px;
+ background:
+ radial-gradient(ellipse at 50% 0%,#fff0e8 0%,transparent 65%),
+ #fafafa;
+}
+
+.tag{
+ display:inline-block;
+ padding:9px 16px;
+ border:1px solid #ffd7c4;
+ border-radius:30px;
+ background:#fff;
+ color:var(--orange);
+ font-size:11px;
+ font-weight:bold;
+ letter-spacing:2px;
+}
+
+.hero h1{
+ font-size:clamp(42px,7vw,76px);
+ line-height:1.08;
+ margin:28px 0 20px;
+ letter-spacing:-3px;
+}
+
+.hero h1 span{color:var(--orange)}
+
+.hero p{
+ max-width:590px;
+ margin:0 auto 32px;
+ color:var(--gray);
+ font-size:16px;
+ line-height:1.8;
+}
+
+.btn{
+ display:inline-block;
+ background:var(--orange);
+ color:white;
+ padding:15px 26px;
+ border-radius:9px;
+ text-decoration:none;
+ font-size:14px;
+ font-weight:bold;
+ transition:.25s;
+ border:none;
+ cursor:pointer;
+}
+
+.btn:hover{
+ background:#e95512;
+ transform:translateY(-2px);
+}
+
+.hero-note{
+ margin-top:22px;
+ color:#999;
+ font-size:12px;
+}
+
+.section{
+ padding:85px 7%;
+}
+
+.section-heading{
+ text-align:center;
+ margin-bottom:45px;
+}
+
+.section-heading .tag{
+ margin-bottom:17px;
+}
+
+.section h2{
+ font-size:clamp(28px,4vw,38px);
+ letter-spacing:-1px;
+ margin-bottom:12px;
+}
+
+.sub{
+ color:var(--gray);
+ font-size:15px;
+ line-height:1.7;
+}
+
+.tools{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:22px;
+}
+
+.card{
+ background:#fff;
+ border:1px solid var(--border);
+ border-radius:16px;
+ padding:28px;
+ transition:.3s;
+ position:relative;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+ border-color:#ffc5a9;
+ box-shadow:0 15px 35px rgba(0,0,0,.055);
+}
+
+.emoji{
+ width:55px;
+ height:55px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:#fff2eb;
+ border-radius:13px;
+ font-size:27px;
+}
+
+.card h3{
+ font-size:18px;
+ margin:21px 0 10px;
+}
+
+.card p{
+ color:var(--gray);
+ font-size:13px;
+ line-height:1.7;
+ min-height:43px;
+}
+
+.tool-btn{
+ display:inline-block;
+ margin-top:22px;
+ padding:11px 17px;
+ background:#fff3ec;
+ color:var(--orange);
+ border:1px solid #ffe0d0;
+ border-radius:8px;
+ font-weight:bold;
+ font-size:12px;
+ cursor:pointer;
+ transition:.2s;
+}
+
+.tool-btn:hover{
+ background:var(--orange);
+ color:white;
+}
+
+.pricing{
+ background:#fafafa;
+}
+
+.pricing .card{
+ padding:32px;
+}
+
+.price{
+ font-size:37px;
+ font-weight:900;
+ margin:22px 0 10px;
+ letter-spacing:-1px;
+}
+
+.price small{
+ font-size:13px;
+ color:#888;
+ font-weight:normal;
+}
+
+.plan-label{
+ color:var(--orange);
+ font-size:11px;
+ font-weight:bold;
+ letter-spacing:1px;
+}
+
+.pricing .card p{
+ min-height:auto;
+}
+
+.plan-btn{
+ display:block;
+ text-align:center;
+ text-decoration:none;
+ padding:13px;
+ border:1px solid #ddd;
+ color:#222;
+ border-radius:8px;
+ margin-top:25px;
+ font-size:13px;
+ font-weight:bold;
+}
+
+.featured{
+ border:2px solid var(--orange)!important;
+}
+
+.featured .plan-btn{
+ background:var(--orange);
+ color:white;
+ border-color:var(--orange);
+}
+
+footer{
+ background:#171717;
+ color:white;
+ padding:55px 7% 25px;
+}
+
+.footer-content{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:25px;
+}
+
+footer .logo span{color:var(--orange)}
+
+footer p{
+ color:#aaa;
+ font-size:13px;
+ margin-top:12px;
+}
+
+.footer-links{
+ display:flex;
+ gap:20px;
+ flex-wrap:wrap;
+}
+
+.footer-links a{
+ color:#ccc;
+ text-decoration:none;
+ font-size:13px;
+}
+
+.footer-links a:hover{color:var(--orange)}
+
+.copyright{
+ text-align:center;
+ border-top:1px solid #333;
+ margin-top:35px;
+ padding-top:22px;
+ color:#888;
+ font-size:12px;
+}
+
+@media(max-width:650px){
+ nav{
+  height:auto;
+  min-height:70px;
+  padding:15px 5%;
+  flex-wrap:wrap;
+  gap:15px;
+ }
+ .logo{font-size:21px}
+ .nav-links{
+  width:100%;
+  justify-content:space-between;
+  gap:8px;
+ }
+ .nav-links a{font-size:12px}
+ .nav-btn{padding:9px 12px}
+ .hero{padding:80px 18px}
+ .hero h1{letter-spacing:-2px}
+ .section{padding:65px 5%}
+ .tools{grid-template-columns:1fr}
+ .footer-content{
+  flex-direction:column;
+  align-items:flex-start;
+ }
 }
 </style>
 </head>
+
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
-<div class="logo">EDITO<span>CREATION.</span></div>
-<div>
-<a href="#home">Home</a>
-<a href="#tools">Tools</a>
-<a href="#pricing">Pricing</a>
-<a href="#login">Login</a>
-</div>
+ <div class="logo">EDITO<span>CREATION.</span></div>
+
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#tools">Tools</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#login" class="nav-btn">Login</a>
+ </div>
 </nav>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
-<div class="tag">WELCOME TO EDITOCREATION</div>
-<h1>Create Better.<br><span>Grow Faster.</span></h1>
-<p>Your creative space for premium templates,
-creator tools and digital resources.
-Everything you need to grow your content.</p>
-<a href="#tools" class="btn">Explore Tools →</a>
+
+ <div class="tag">WELCOME TO EDITOCREATION</div>
+
+ <h1>Create Better.<br>
+ <span>Grow Faster.</span></h1>
+
+ <p>
+ Your creative space for premium creator tools,
+ templates and digital resources.
+ Everything you need to create, design and grow.
+ </p>
+
+ <a href="#tools" class="btn">Explore All Tools →</a>
+
+ <div class="hero-note">
+ Create. Design. Inspire.
+ </div>
+
 </section>
+
+<!-- ALL CREATOR TOOLS -->
 
 <section class="section" id="tools">
-<h2>Everything for Creators</h2>
-<p class="sub">Powerful resources to improve your content.</p>
-<div class="tools">
-<div class="card">
-<div class="emoji">✍️</div>
-<h3>Caption Studio</h3>
-<p>Create engaging captions and content ideas.</p>
-</div>
-<div class="card">
-<div class="emoji">🎨</div>
-<h3>Template Library</h3>
-<p>Explore creative templates for your content.</p>
-</div>
-<div class="card">
-<div class="emoji">🖼️</div>
-<h3>Thumbnail Studio</h3>
-<p>Discover resources for better thumbnails.</p>
-</div>
-<div class="card">
-<div class="emoji">📅</div>
-<h3>Creator Planner</h3>
-<p>Organize your content and publishing ideas.</p>
-</div>
-</div>
+
+ <div class="section-heading">
+  <div class="tag">CREATOR TOOLKIT</div>
+  <h2>Everything for Creators</h2>
+  <p class="sub">
+   Powerful creative tools in one place.
+   Make your content stand out.
+  </p>
+ </div>
+
+ <div class="tools">
+
+  <div class="card">
+   <div class="emoji">✍️</div>
+   <h3>Caption Studio</h3>
+   <p>
+    Generate engaging captions, creative ideas
+    and social media content.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Caption Studio')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🎨</div>
+   <h3>Template Library</h3>
+   <p>
+    Explore creative templates for your
+    social media and designs.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Template Library')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🖼️</div>
+   <h3>Thumbnail Studio</h3>
+   <p>
+    Discover thumbnail resources,
+    design guides and useful tips.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Thumbnail Studio')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📅</div>
+   <h3>Creator Planner</h3>
+   <p>
+    Organize your content ideas
+    and publishing schedule.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Creator Planner')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">✂️</div>
+   <h3>Background Remover</h3>
+   <p>
+    Remove image backgrounds easily
+    for your creative projects.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Background Remover')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🔊</div>
+   <h3>Text to Speech</h3>
+   <p>
+    Convert written text into
+    natural-sounding voice.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Text to Speech')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">👤</div>
+   <h3>Username Generator</h3>
+   <p>
+    Discover creative usernames
+    for your social media accounts.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Username Generator')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🌈</div>
+   <h3>Color Palette</h3>
+   <p>
+    Explore beautiful color combinations
+    for your next design.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('Color Palette')">
+    Open Tool →
+   </button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📱</div>
+   <h3>QR Code Generator</h3>
+   <p>
+    Create QR codes for your links
+    and digital resources.
+   </p>
+   <button class="tool-btn" onclick="comingSoon('QR Code Generator')">
+    Open Tool →
+   </button>
+  </div>
+
+ </div>
 </section>
+
+<!-- SUBSCRIPTION PLANS -->
 
 <section class="section pricing" id="pricing">
-<h2>Simple Pricing</h2>
-<p class="sub">Choose the plan that fits your creativity.</p>
-<div class="tools">
-<div class="card">
-<h3>Free</h3>
-<div class="price">₹0</div>
-<p>Basic creator resources.</p>
-</div>
-<div class="card">
-<h3>Creator Pro</h3>
-<div class="price">₹149 <small>/month</small></div>
-<p>Premium templates and resources.</p>
-</div>
-<div class="card">
-<h3>Creator Elite</h3>
-<div class="price">₹299 <small>/month</small></div>
-<p>Exclusive creator resources.</p>
-</div>
-</div>
+
+ <div class="section-heading">
+  <div class="tag">OUR PLANS</div>
+  <h2>Simple & Flexible Pricing</h2>
+  <p class="sub">
+   Choose the plan that fits your creativity.
+  </p>
+ </div>
+
+ <div class="tools">
+
+  <div class="card">
+   <div class="plan-label">GET STARTED</div>
+   <h3>Free</h3>
+   <div class="price">₹0</div>
+   <p>Basic creator resources.</p>
+   <a href="#tools" class="plan-btn">Explore Free Tools</a>
+  </div>
+
+  <div class="card featured">
+   <div class="plan-label">CREATOR FAVORITE</div>
+   <h3>Creator Pro</h3>
+   <div class="price">₹149 <small>/month</small></div>
+   <p>Premium templates and creator resources.</p>
+   <a href="#login" class="plan-btn">Get Started</a>
+  </div>
+
+  <div class="card">
+   <div class="plan-label">PREMIUM EXPERIENCE</div>
+   <h3>Creator Elite</h3>
+   <div class="price">₹299 <small>/month</small></div>
+   <p>Exclusive creator resources and premium access.</p>
+   <a href="#login" class="plan-btn">Get Started</a>
+  </div>
+
+ </div>
 </section>
+
+<!-- FOOTER -->
 
 <footer id="login">
-<div class="logo">EDITO<span>CREATION.</span></div>
-<p>CREATE. DESIGN. INSPIRE.</p>
-<p>© 2026 EDITOCREATION. All rights reserved.</p>
+
+ <div class="footer-content">
+
+  <div>
+   <div class="logo">EDITO<span>CREATION.</span></div>
+   <p>CREATE. DESIGN. INSPIRE.</p>
+  </div>
+
+  <div class="footer-links">
+   <a href="#home">Home</a>
+   <a href="#tools">Tools</a>
+   <a href="#pricing">Pricing</a>
+   <a href="mailto:contact@editocreation.com">Contact</a>
+  </div>
+
+ </div>
+
+ <div class="copyright">
+  © 2026 EDITOCREATION. All rights reserved.
+ </div>
+
 </footer>
 
-<section class="section" id="creator-tools">
-  <h2>Creator Tools</h2>
-  <p class="sub">Powerful tools for every creator.</p>
-
-  <div class="tools">
-
-    <div class="card">
-      <div class="emoji">🖼️</div>
-      <h3>Background Remover</h3>
-      <p>Remove image backgrounds easily.</p>
-      <button onclick="alert('Background Remover coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🔊</div>
-      <h3>Text to Speech</h3>
-      <p>Convert your text into voice.</p>
-      <button onclick="alert('Text to Speech coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">✍️</div>
-      <h3>Caption Generator</h3>
-      <p>Create engaging social media captions.</p>
-      <button onclick="alert('Caption Generator coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">👤</div>
-      <h3>Username Generator</h3>
-      <p>Discover creative usernames.</p>
-      <button onclick="alert('Username Generator coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎨</div>
-      <h3>Color Palette</h3>
-      <p>Explore beautiful color combinations.</p>
-      <button onclick="alert('Color Palette coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">📱</div>
-      <h3>QR Code Generator</h3>
-      <p>Create QR codes for your links.</p>
-      <button onclick="alert('QR Code Generator coming soon!')">Open Tool</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎬</div>
-      <h3>Thumbnail Guide</h3>
-      <p>Learn professional thumbnail sizes.</p>
-      <button onclick="alert('Thumbnail Guide coming soon!')">Open Tool</button>
-    </div>
-
-  </div>
-</section>
+<script>
+function comingSoon(name){
+ alert(name + " is coming soon!");
+}
+</script>
 
 </body>
 </html>
+
