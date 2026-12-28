@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EditoCreation | Create. Design. Inspire.</title>
-<meta name="description" content="EditoCreation - Free creative tools and resources for creators.">
+<meta name="description" content="EditoCreation - Creative tools and resources for creators.">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -17,170 +17,89 @@ html{scroll-behavior:smooth}
 --gray:#77717F;
 --border:#EAE6F1;
 }
-body{
-font-family:Arial,sans-serif;
-background:#fff;
-color:var(--text);
-overflow-x:hidden;
-}
+body{font-family:Arial,sans-serif;background:#fff;color:var(--text);overflow-x:hidden}
 nav{
-min-height:75px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:15px 7%;
+min-height:75px;display:flex;align-items:center;
+justify-content:space-between;padding:15px 7%;
 border-bottom:1px solid var(--border);
-background:white;
-position:sticky;
-top:0;
-z-index:100;
+background:white;position:sticky;top:0;z-index:100;
 }
 .logo{font-size:24px;font-weight:900;letter-spacing:-1px}
 .logo span{color:var(--primary)}
 .nav-links{display:flex;align-items:center;gap:27px}
-.nav-links a{
-text-decoration:none;
-color:#393442;
-font-size:14px;
-font-weight:bold;
-}
+.nav-links a{text-decoration:none;color:#393442;font-size:14px;font-weight:bold}
 .nav-links a:hover{color:var(--primary)}
-.nav-btn{
-background:var(--primary);
-color:white!important;
-padding:12px 20px;
-border-radius:9px;
-}
+.nav-btn{background:var(--primary);color:white!important;padding:12px 20px;border-radius:9px}
 .hero{
-text-align:center;
-padding:110px 20px 100px;
+text-align:center;padding:110px 20px 100px;
 background:radial-gradient(ellipse at 50% 0%,#eee8ff 0%,transparent 65%),#faf9fd;
 }
 .tag{
-display:inline-block;
-padding:9px 16px;
-border:1px solid #d9ccff;
-border-radius:30px;
-background:white;
-color:var(--primary);
-font-size:11px;
-font-weight:bold;
-letter-spacing:2px;
+display:inline-block;padding:9px 16px;border:1px solid #d9ccff;
+border-radius:30px;background:white;color:var(--primary);
+font-size:11px;font-weight:bold;letter-spacing:2px;
 }
-.hero h1{
-font-size:clamp(42px,7vw,76px);
-line-height:1.08;
-margin:28px 0 20px;
-letter-spacing:-3px;
-}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:28px 0 20px;letter-spacing:-3px}
 .hero h1 span{color:var(--primary)}
-.hero p{
-max-width:590px;
-margin:0 auto 32px;
-color:var(--gray);
-font-size:16px;
-line-height:1.8;
-}
+.hero p{max-width:590px;margin:0 auto 32px;color:var(--gray);font-size:16px;line-height:1.8}
 .btn{
-display:inline-block;
-background:var(--primary);
-color:white;
-padding:15px 26px;
-border-radius:9px;
-text-decoration:none;
-font-size:14px;
-font-weight:bold;
-transition:.25s;
-border:0;
-cursor:pointer;
+display:inline-block;background:var(--primary);color:white;
+padding:15px 26px;border-radius:9px;text-decoration:none;
+font-size:14px;font-weight:bold;transition:.25s;border:0;cursor:pointer;
 }
 .btn:hover{background:#5030BB;transform:translateY(-2px)}
 .hero-note{margin-top:22px;color:#999;font-size:12px}
 .section{padding:85px 7%}
 .section-heading{text-align:center;margin-bottom:45px}
 .section-heading .tag{margin-bottom:17px}
-.section h2{
-font-size:clamp(28px,4vw,38px);
-letter-spacing:-1px;
-margin-bottom:12px;
-}
+.section h2{font-size:clamp(28px,4vw,38px);letter-spacing:-1px;margin-bottom:12px}
 .sub{color:var(--gray);font-size:15px;line-height:1.7}
-.tools{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-gap:22px;
-}
-.card{
-background:white;
-border:1px solid var(--border);
-border-radius:16px;
-padding:28px;
-transition:.3s;
-}
-.card:hover{
-transform:translateY(-5px);
-border-color:#cbbaff;
-box-shadow:0 15px 35px rgba(68,42,130,.08);
-}
-.emoji{
-width:55px;height:55px;
-display:flex;
-align-items:center;
-justify-content:center;
-background:var(--light);
-border-radius:13px;
-font-size:27px;
-}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:white;border:1px solid var(--border);border-radius:16px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#cbbaff;box-shadow:0 15px 35px rgba(68,42,130,.08)}
+.emoji{width:55px;height:55px;display:flex;align-items:center;justify-content:center;background:var(--light);border-radius:13px;font-size:27px}
 .card h3{font-size:18px;margin:21px 0 10px}
-.card p{
-color:var(--gray);
-font-size:13px;
-line-height:1.7;
-min-height:43px;
-}
-.tool-btn{
-display:inline-block;
-margin-top:22px;
-padding:11px 17px;
-background:var(--light);
-color:var(--primary);
-border:1px solid #ded3ff;
-border-radius:8px;
-font-weight:bold;
-font-size:12px;
-cursor:pointer;
-transition:.2s;
-}
+.card p{color:var(--gray);font-size:13px;line-height:1.7;min-height:43px}
+.tool-btn{display:inline-block;margin-top:22px;padding:11px 17px;background:var(--light);color:var(--primary);border:1px solid #ded3ff;border-radius:8px;font-weight:bold;font-size:12px;cursor:pointer}
 .tool-btn:hover{background:var(--primary);color:white}
-footer{
-background:#211D2B;
-color:white;
-padding:55px 7% 25px;
-}
-.footer-content{
-display:flex;
-justify-content:space-between;
-align-items:center;
-flex-wrap:wrap;
-gap:25px;
-}
+footer{background:#211D2B;color:white;padding:55px 7% 25px}
+.footer-content{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:25px}
 footer .logo span{color:#AA91FF}
 footer p{color:#aaa;font-size:13px;margin-top:12px}
 .footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer-links a{
-color:#ccc;
-text-decoration:none;
-font-size:13px;
+.footer-links a{color:#ccc;text-decoration:none;font-size:13px}
+.copyright{text-align:center;border-top:1px solid #393442;margin-top:35px;padding-top:22px;color:#888;font-size:12px}
+
+/* Authentication */
+.auth-overlay{
+display:none;position:fixed;inset:0;background:rgba(20,15,35,.65);
+z-index:500;align-items:center;justify-content:center;padding:18px;
 }
-.footer-links a:hover{color:#AA91FF}
-.copyright{
-text-align:center;
-border-top:1px solid #393442;
-margin-top:35px;
-padding-top:22px;
-color:#888;
-font-size:12px;
+.auth-overlay.show{display:flex}
+.auth-box{
+background:white;width:100%;max-width:420px;padding:30px;
+border-radius:17px;position:relative;max-height:90vh;overflow-y:auto;
 }
+.auth-box h2{font-size:25px;margin-bottom:8px}
+.auth-desc{font-size:13px;color:var(--gray);margin-bottom:23px;line-height:1.6}
+.close-btn{position:absolute;right:17px;top:15px;border:0;background:none;font-size:25px;cursor:pointer;color:#777}
+.auth-box label{display:block;font-size:13px;font-weight:bold;margin:15px 0 7px}
+.auth-box input{
+width:100%;padding:13px;border:1px solid var(--border);
+border-radius:8px;font-size:14px;outline:none;
+}
+.auth-box input:focus{border-color:var(--primary)}
+.auth-submit{width:100%;margin-top:20px}
+.auth-switch{text-align:center;font-size:13px;margin-top:18px;color:var(--gray)}
+.auth-switch a,.forgot-link{color:var(--primary);font-weight:bold;cursor:pointer;text-decoration:none}
+.forgot-link{display:block;text-align:right;font-size:12px;margin-top:12px}
+.auth-message{font-size:13px;line-height:1.6;margin-top:15px;display:none;padding:11px;border-radius:8px}
+.auth-message.success{display:block;background:#eaf8ef;color:#176b36}
+.auth-message.error{display:block;background:#fff0f0;color:#a52828}
+#userArea{display:flex;align-items:center;gap:12px}
+#userEmail{font-size:12px;color:var(--gray);max-width:120px;overflow:hidden;text-overflow:ellipsis}
+.secondary-btn{background:var(--light);color:var(--primary);padding:10px 14px;border:0;border-radius:8px;font-weight:bold;cursor:pointer}
+
 @media(max-width:650px){
 nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 .logo{font-size:21px}
@@ -192,10 +111,10 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 .section{padding:65px 5%}
 .tools{grid-template-columns:1fr}
 .footer-content{flex-direction:column;align-items:flex-start}
+.auth-box{padding:24px}
 }
 </style>
 </head>
-
 <body>
 
 <nav>
@@ -203,122 +122,254 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <div class="nav-links">
 <a href="#home">Home</a>
 <a href="#tools">Tools</a>
-<a href="#login" class="nav-btn">Login</a>
+<a href="#" class="nav-btn" id="loginBtn" onclick="openAuth('login');return false">Login</a>
+<div id="userArea" style="display:none">
+<span id="userEmail"></span>
+<button class="secondary-btn" onclick="logout()">Logout</button>
+</div>
 </div>
 </nav>
 
 <section class="hero" id="home">
 <div class="tag">WELCOME TO EDITOCREATION</div>
 <h1>Create Better.<br><span>Grow Faster.</span></h1>
-<p>
-Your creative space for free creator tools,
-templates and digital resources.
-Everything you need to create, design and grow.
-</p>
+<p>Your creative space for free creator tools, templates and digital resources. Everything you need to create, design and grow.</p>
 <a href="#tools" class="btn">Explore All Tools →</a>
 <div class="hero-note">CREATE. DESIGN. INSPIRE.</div>
 </section>
 
 <section class="section" id="tools">
-
 <div class="section-heading">
 <div class="tag">CREATOR TOOLKIT</div>
 <h2>Everything for Creators</h2>
 <p class="sub">Powerful creative tools in one place.</p>
 </div>
-
 <div class="tools">
 
-<div class="card">
-<div class="emoji">✍️</div>
-<h3>Caption Studio</h3>
-<p>Generate engaging captions and creative social media ideas.</p>
-<button class="tool-btn" onclick="comingSoon('Caption Studio')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">✍️</div><h3>Caption Studio</h3><p>Generate engaging captions and creative social media ideas.</p><button class="tool-btn" onclick="comingSoon('Caption Studio')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">🎨</div>
-<h3>Template Library</h3>
-<p>Explore creative templates for your social media and designs.</p>
-<button class="tool-btn" onclick="comingSoon('Template Library')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">🎨</div><h3>Template Library</h3><p>Explore creative templates for your social media and designs.</p><button class="tool-btn" onclick="comingSoon('Template Library')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">🖼️</div>
-<h3>Thumbnail Studio</h3>
-<p>Discover thumbnail resources, sizes and design guides.</p>
-<button class="tool-btn" onclick="comingSoon('Thumbnail Studio')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">🖼️</div><h3>Thumbnail Studio</h3><p>Discover thumbnail resources, sizes and design guides.</p><button class="tool-btn" onclick="comingSoon('Thumbnail Studio')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">📅</div>
-<h3>Creator Planner</h3>
-<p>Organize your content ideas and publishing schedule.</p>
-<button class="tool-btn" onclick="comingSoon('Creator Planner')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">📅</div><h3>Creator Planner</h3><p>Organize your content ideas and publishing schedule.</p><button class="tool-btn" onclick="comingSoon('Creator Planner')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">✂️</div>
-<h3>Background Remover</h3>
-<p>Remove image backgrounds for your creative projects.</p>
-<button class="tool-btn" onclick="comingSoon('Background Remover')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">✂️</div><h3>Background Remover</h3><p>Remove image backgrounds for your creative projects.</p><button class="tool-btn" onclick="comingSoon('Background Remover')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">🔊</div>
-<h3>Text to Speech</h3>
-<p>Convert written text into natural-sounding voice.</p>
-<button class="tool-btn" onclick="comingSoon('Text to Speech')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">🔊</div><h3>Text to Speech</h3><p>Convert written text into natural-sounding voice.</p><button class="tool-btn" onclick="comingSoon('Text to Speech')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">👤</div>
-<h3>Username Generator</h3>
-<p>Discover creative usernames for social media accounts.</p>
-<button class="tool-btn" onclick="comingSoon('Username Generator')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">👤</div><h3>Username Generator</h3><p>Discover creative usernames for social media accounts.</p><button class="tool-btn" onclick="comingSoon('Username Generator')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">🌈</div>
-<h3>Color Palette</h3>
-<p>Explore beautiful color combinations for your next design.</p>
-<button class="tool-btn" onclick="comingSoon('Color Palette')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">🌈</div><h3>Color Palette</h3><p>Explore beautiful color combinations for your next design.</p><button class="tool-btn" onclick="comingSoon('Color Palette')">Open Tool →</button></div>
 
-<div class="card">
-<div class="emoji">📱</div>
-<h3>QR Code Generator</h3>
-<p>Create QR codes for your links and digital resources.</p>
-<button class="tool-btn" onclick="comingSoon('QR Code Generator')">Open Tool →</button>
-</div>
+<div class="card"><div class="emoji">📱</div><h3>QR Code Generator</h3><p>Create QR codes for your links and digital resources.</p><button class="tool-btn" onclick="comingSoon('QR Code Generator')">Open Tool →</button></div>
 
 </div>
 </section>
 
-<footer id="login">
+<footer>
 <div class="footer-content">
-<div>
-<div class="logo">EDITO<span>CREATION.</span></div>
-<p>CREATE. DESIGN. INSPIRE.</p>
-</div>
+<div><div class="logo">EDITO<span>CREATION.</span></div><p>CREATE. DESIGN. INSPIRE.</p></div>
 <div class="footer-links">
-<a href="#home">Home</a>
-<a href="#tools">Tools</a>
+<a href="#home">Home</a><a href="#tools">Tools</a>
 <a href="mailto:contact@editocreation.com">Contact</a>
 </div>
 </div>
-<div class="copyright">
-© 2026 EDITOCREATION. All rights reserved.
-</div>
+<div class="copyright">© 2026 EDITOCREATION. All rights reserved.</div>
 </footer>
 
+<!-- Authentication popup -->
+<div class="auth-overlay" id="authOverlay" onclick="outsideClose(event)">
+<div class="auth-box">
+<button class="close-btn" onclick="closeAuth()">×</button>
+<div class="logo">EDITO<span>CREATION.</span></div>
+
+<div id="authFormArea">
+<h2 id="authTitle">Welcome Back</h2>
+<p class="auth-desc" id="authDesc">Login to your EditoCreation account.</p>
+
+<form id="authForm">
+<div id="nameField" style="display:none">
+<label for="fullName">Full Name</label>
+<input id="fullName" type="text" autocomplete="name" placeholder="Enter your name">
+</div>
+
+<label for="email">Email Address</label>
+<input id="email" type="email" required autocomplete="email" placeholder="Enter your email">
+
+<label for="password">Password</label>
+<input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="Enter password">
+
+<a class="forgot-link" id="forgotLink" onclick="openAuth('forgot')">Forgot Password?</a>
+<button class="btn auth-submit" type="submit" id="submitBtn">Login</button>
+</form>
+
+<div class="auth-message" id="authMessage" role="status"></div>
+<p class="auth-switch" id="authSwitch">Don't have an account? <a onclick="openAuth('signup')">Create Account</a></p>
+</div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+const SUPABASE_URL = "https://tvntiyfnexgcwsjjykvi.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Doea9bSemCAl4iqIxDPAEQ_f4NzTjHB";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+let authMode = "login";
+
+function openAuth(mode){
+ authMode = mode;
+ document.getElementById("authOverlay").classList.add("show");
+ document.getElementById("authFormArea").style.display="block";
+ document.getElementById("authMessage").style.display="none";
+
+ const nameField=document.getElementById("nameField");
+ const forgot=document.getElementById("forgotLink");
+ const title=document.getElementById("authTitle");
+ const desc=document.getElementById("authDesc");
+ const submit=document.getElementById("submitBtn");
+ const sw=document.getElementById("authSwitch");
+ const password=document.getElementById("password");
+
+ nameField.style.display=mode==="signup"?"block":"none";
+ document.getElementById("fullName").required=mode==="signup";
+ forgot.style.display=mode==="login"?"block":"none";
+ password.style.display=mode==="forgot"?"none":"block";
+ password.required=mode!=="forgot";
+
+ if(mode==="signup"){
+  title.textContent="Create Account";
+  desc.textContent="Join EditoCreation and start creating.";
+  submit.textContent="Create Account";
+  sw.innerHTML='Already have an account? <a onclick="openAuth(\\'login\\')">Login</a>';
+ }else if(mode==="forgot"){
+  title.textContent="Reset Password";
+  desc.textContent="Enter your email to receive a password reset link.";
+  submit.textContent="Send Reset Link";
+  sw.innerHTML='<a onclick="openAuth(\\'login\\')">Back to Login</a>';
+ }else{
+  title.textContent="Welcome Back";
+  desc.textContent="Login to your EditoCreation account.";
+  submit.textContent="Login";
+  sw.innerHTML='Don\\'t have an account? <a onclick="openAuth(\\'signup\\')">Create Account</a>';
+ }
+}
+
+function closeAuth(){
+ document.getElementById("authOverlay").classList.remove("show");
+}
+function outsideClose(e){
+ if(e.target.id==="authOverlay") closeAuth();
+}
+function showMessage(message,type){
+ const box=document.getElementById("authMessage");
+ box.textContent=message;
+ box.className="auth-message "+type;
+ box.style.display="block";
+}
+
+document.getElementById("authForm").addEventListener("submit",async function(e){
+ e.preventDefault();
+ const email=document.getElementById("email").value.trim();
+ const password=document.getElementById("password").value;
+ const fullName=document.getElementById("fullName").value.trim();
+ const btn=document.getElementById("submitBtn");
+
+ btn.disabled=true;
+ btn.textContent="Please wait...";
+
+ try{
+  if(authMode==="signup"){
+   const {data,error}=await supabaseClient.auth.signUp({
+    email,
+    password,
+    options:{
+     data:{full_name:fullName},
+     emailRedirectTo:window.location.origin+window.location.pathname
+    }
+   });
+   if(error) throw error;
+   showMessage("Account created! Please check your email and verify your address before logging in.","success");
+
+  }else if(authMode==="login"){
+   const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});
+   if(error) throw error;
+   await saveProfile(data.user);
+   showMessage("Login successful! Welcome to EditoCreation.","success");
+   setTimeout(closeAuth,1000);
+
+  }else if(authMode==="forgot"){
+   const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{
+    redirectTo:window.location.origin+window.location.pathname
+   });
+   if(error) throw error;
+   showMessage("If the email is registered, a password reset link will be sent.","success");
+  }
+ }catch(error){
+  showMessage(error.message || "Something went wrong. Please try again.","error");
+ }finally{
+  btn.disabled=false;
+  btn.textContent=authMode==="signup"?"Create Account":authMode==="forgot"?"Send Reset Link":"Login";
+ }
+});
+
+async function saveProfile(user){
+ if(!user) return;
+ const fullName=user.user_metadata?.full_name || "";
+ const {error}=await supabaseClient.from("profiles").upsert({
+  id:user.id,
+  full_name:fullName
+ },{onConflict:"id"});
+ if(error) console.error("Profile save error:",error.message);
+}
+
+async function updateUI(user){
+ const loginBtn=document.getElementById("loginBtn");
+ const userArea=document.getElementById("userArea");
+ if(user){
+  loginBtn.style.display="none";
+  userArea.style.display="flex";
+  document.getElementById("userEmail").textContent=user.email;
+ }else{
+  loginBtn.style.display="inline-block";
+  userArea.style.display="none";
+ }
+}
+
+async function logout(){
+ const {error}=await supabaseClient.auth.signOut();
+ if(error){alert(error.message);return;}
+ updateUI(null);
+ alert("You have logged out.");
+}
+
+supabaseClient.auth.onAuthStateChange((event,session)=>{
+ updateUI(session?.user || null);
+ if(event==="PASSWORD_RECOVERY"){
+  const newPassword=prompt("Enter your new password (at least 6 characters):");
+  if(newPassword && newPassword.length>=6){
+   supabaseClient.auth.updateUser({password:newPassword})
+    .then(({error})=>alert(error?"Error: "+error.message:"Password updated successfully."));
+  }
+ }
+});
+
+(async()=>{
+ const {data}=await supabaseClient.auth.getSession();
+ updateUI(data.session?.user || null);
+})();
+
 function comingSoon(name){
-alert(name + " is coming soon!");
+ alert(name+" is coming soon!");
 }
 </script>
-
 </body>
 </html>
+
 
 
