@@ -115,6 +115,7 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 }
 </style>
 </head>
+
 <body>
 
 <nav>
@@ -123,6 +124,7 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <a href="#home">Home</a>
 <a href="#tools">Tools</a>
 <a href="#" class="nav-btn" id="loginBtn" onclick="openAuth('login');return false">Login</a>
+
 <div id="userArea" style="display:none">
 <span id="userEmail"></span>
 <button class="secondary-btn" onclick="logout()">Logout</button>
@@ -144,34 +146,84 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <h2>Everything for Creators</h2>
 <p class="sub">Powerful creative tools in one place.</p>
 </div>
+
 <div class="tools">
 
-<div class="card"><div class="emoji">✍️</div><h3>Caption Studio</h3><p>Generate engaging captions and creative social media ideas.</p><button class="tool-btn" onclick="comingSoon('Caption Studio')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">✍️</div>
+<h3>Caption Studio</h3>
+<p>Generate engaging captions and creative social media ideas.</p>
+<button class="tool-btn" onclick="comingSoon('Caption Studio')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">🎨</div><h3>Template Library</h3><p>Explore creative templates for your social media and designs.</p><button class="tool-btn" onclick="comingSoon('Template Library')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">🎨</div>
+<h3>Template Library</h3>
+<p>Explore creative templates for your social media and designs.</p>
+<button class="tool-btn" onclick="comingSoon('Template Library')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">🖼️</div><h3>Thumbnail Studio</h3><p>Discover thumbnail resources, sizes and design guides.</p><button class="tool-btn" onclick="comingSoon('Thumbnail Studio')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">🖼️</div>
+<h3>Thumbnail Studio</h3>
+<p>Discover thumbnail resources, sizes and design guides.</p>
+<button class="tool-btn" onclick="comingSoon('Thumbnail Studio')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">📅</div><h3>Creator Planner</h3><p>Organize your content ideas and publishing schedule.</p><button class="tool-btn" onclick="comingSoon('Creator Planner')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">📅</div>
+<h3>Creator Planner</h3>
+<p>Organize your content ideas and publishing schedule.</p>
+<button class="tool-btn" onclick="comingSoon('Creator Planner')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">✂️</div><h3>Background Remover</h3><p>Remove image backgrounds for your creative projects.</p><button class="tool-btn" onclick="comingSoon('Background Remover')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">✂️</div>
+<h3>Background Remover</h3>
+<p>Remove image backgrounds for your creative projects.</p>
+<button class="tool-btn" onclick="comingSoon('Background Remover')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">🔊</div><h3>Text to Speech</h3><p>Convert written text into natural-sounding voice.</p><button class="tool-btn" onclick="comingSoon('Text to Speech')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">🔊</div>
+<h3>Text to Speech</h3>
+<p>Convert written text into natural-sounding voice.</p>
+<button class="tool-btn" onclick="comingSoon('Text to Speech')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">👤</div><h3>Username Generator</h3><p>Discover creative usernames for social media accounts.</p><button class="tool-btn" onclick="comingSoon('Username Generator')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">👤</div>
+<h3>Username Generator</h3>
+<p>Discover creative usernames for social media accounts.</p>
+<button class="tool-btn" onclick="comingSoon('Username Generator')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">🌈</div><h3>Color Palette</h3><p>Explore beautiful color combinations for your next design.</p><button class="tool-btn" onclick="comingSoon('Color Palette')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">🌈</div>
+<h3>Color Palette</h3>
+<p>Explore beautiful color combinations for your next design.</p>
+<button class="tool-btn" onclick="comingSoon('Color Palette')">Open Tool →</button>
+</div>
 
-<div class="card"><div class="emoji">📱</div><h3>QR Code Generator</h3><p>Create QR codes for your links and digital resources.</p><button class="tool-btn" onclick="comingSoon('QR Code Generator')">Open Tool →</button></div>
+<div class="card">
+<div class="emoji">📱</div>
+<h3>QR Code Generator</h3>
+<p>Create QR codes for your links and digital resources.</p>
+<button class="tool-btn" onclick="comingSoon('QR Code Generator')">Open Tool →</button>
+</div>
 
 </div>
 </section>
 
 <footer>
 <div class="footer-content">
-<div><div class="logo">EDITO<span>CREATION.</span></div><p>CREATE. DESIGN. INSPIRE.</p></div>
+<div>
+<div class="logo">EDITO<span>CREATION.</span></div>
+<p>CREATE. DESIGN. INSPIRE.</p>
+</div>
 <div class="footer-links">
-<a href="#home">Home</a><a href="#tools">Tools</a>
+<a href="#home">Home</a>
+<a href="#tools">Tools</a>
 <a href="mailto:contact@editocreation.com">Contact</a>
 </div>
 </div>
@@ -189,6 +241,7 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <p class="auth-desc" id="authDesc">Login to your EditoCreation account.</p>
 
 <form id="authForm">
+
 <div id="nameField" style="display:none">
 <label for="fullName">Full Name</label>
 <input id="fullName" type="text" autocomplete="name" placeholder="Enter your name">
@@ -201,175 +254,281 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="Enter password">
 
 <a class="forgot-link" id="forgotLink" onclick="openAuth('forgot')">Forgot Password?</a>
+
 <button class="btn auth-submit" type="submit" id="submitBtn">Login</button>
 </form>
 
 <div class="auth-message" id="authMessage" role="status"></div>
-<p class="auth-switch" id="authSwitch">Don't have an account? <a onclick="openAuth('signup')">Create Account</a></p>
+
+<p class="auth-switch" id="authSwitch">
+Don't have an account? <a onclick="openAuth('signup')">Create Account</a>
+</p>
 </div>
 </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
 const SUPABASE_URL = "https://tvntiyfnexgcwsjjykvi.supabase.co";
 const SUPABASE_KEY = "sb_publishable_Doea9bSemCAl4iqIxDPAEQ_f4NzTjHB";
 
+if (!window.supabase) {
+ alert("Supabase library could not load. Please check your internet connection and refresh.");
+ throw new Error("Supabase library not loaded");
+}
+
 const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
+ SUPABASE_URL,
+ SUPABASE_KEY
 );
 
 let authMode = "login";
 
-function openAuth(mode){
+function openAuth(mode) {
  authMode = mode;
+
  document.getElementById("authOverlay").classList.add("show");
- document.getElementById("authFormArea").style.display="block";
- document.getElementById("authMessage").style.display="none";
+ document.getElementById("authFormArea").style.display = "block";
 
- const nameField=document.getElementById("nameField");
- const forgot=document.getElementById("forgotLink");
- const title=document.getElementById("authTitle");
- const desc=document.getElementById("authDesc");
- const submit=document.getElementById("submitBtn");
- const sw=document.getElementById("authSwitch");
- const password=document.getElementById("password");
+ const message = document.getElementById("authMessage");
+ message.style.display = "none";
+ message.textContent = "";
 
- nameField.style.display=mode==="signup"?"block":"none";
- document.getElementById("fullName").required=mode==="signup";
- forgot.style.display=mode==="login"?"block":"none";
- password.style.display=mode==="forgot"?"none":"block";
- password.required=mode!=="forgot";
+ const nameField = document.getElementById("nameField");
+ const forgot = document.getElementById("forgotLink");
+ const title = document.getElementById("authTitle");
+ const desc = document.getElementById("authDesc");
+ const submit = document.getElementById("submitBtn");
+ const sw = document.getElementById("authSwitch");
+ const password = document.getElementById("password");
 
- if(mode==="signup"){
-  title.textContent="Create Account";
-  desc.textContent="Join EditoCreation and start creating.";
-  submit.textContent="Create Account";
-  sw.innerHTML='Already have an account? <a onclick="openAuth(\\'login\\')">Login</a>';
- }else if(mode==="forgot"){
-  title.textContent="Reset Password";
-  desc.textContent="Enter your email to receive a password reset link.";
-  submit.textContent="Send Reset Link";
-  sw.innerHTML='<a onclick="openAuth(\\'login\\')">Back to Login</a>';
- }else{
-  title.textContent="Welcome Back";
-  desc.textContent="Login to your EditoCreation account.";
-  submit.textContent="Login";
-  sw.innerHTML='Don\\'t have an account? <a onclick="openAuth(\\'signup\\')">Create Account</a>';
+ nameField.style.display = mode === "signup" ? "block" : "none";
+ document.getElementById("fullName").required = mode === "signup";
+
+ forgot.style.display = mode === "login" ? "block" : "none";
+
+ password.style.display = mode === "forgot" ? "none" : "block";
+ password.required = mode !== "forgot";
+
+ password.value = "";
+
+ if (mode === "signup") {
+  title.textContent = "Create Account";
+  desc.textContent = "Join EditoCreation and start creating.";
+  submit.textContent = "Create Account";
+
+  sw.innerHTML = `Already have an account? <a onclick="openAuth('login')">Login</a>`;
+
+ } else if (mode === "forgot") {
+  title.textContent = "Reset Password";
+  desc.textContent = "Enter your email to receive a password reset link.";
+  submit.textContent = "Send Reset Link";
+
+  sw.innerHTML = `<a onclick="openAuth('login')">Back to Login</a>`;
+
+ } else {
+  title.textContent = "Welcome Back";
+  desc.textContent = "Login to your EditoCreation account.";
+  submit.textContent = "Login";
+
+  sw.innerHTML = `Don't have an account? <a onclick="openAuth('signup')">Create Account</a>`;
  }
 }
 
-function closeAuth(){
+function closeAuth() {
  document.getElementById("authOverlay").classList.remove("show");
 }
-function outsideClose(e){
- if(e.target.id==="authOverlay") closeAuth();
-}
-function showMessage(message,type){
- const box=document.getElementById("authMessage");
- box.textContent=message;
- box.className="auth-message "+type;
- box.style.display="block";
+
+function outsideClose(e) {
+ if (e.target.id === "authOverlay") {
+  closeAuth();
+ }
 }
 
-document.getElementById("authForm").addEventListener("submit",async function(e){
+function showMessage(message, type) {
+ const box = document.getElementById("authMessage");
+
+ box.textContent = message;
+ box.className = "auth-message " + type;
+ box.style.display = "block";
+}
+
+document.getElementById("authForm").addEventListener("submit", async function(e) {
+
  e.preventDefault();
- const email=document.getElementById("email").value.trim();
- const password=document.getElementById("password").value;
- const fullName=document.getElementById("fullName").value.trim();
- const btn=document.getElementById("submitBtn");
 
- btn.disabled=true;
- btn.textContent="Please wait...";
+ const email = document.getElementById("email").value.trim();
+ const password = document.getElementById("password").value;
+ const fullName = document.getElementById("fullName").value.trim();
 
- try{
-  if(authMode==="signup"){
-   const {data,error}=await supabaseClient.auth.signUp({
-    email,
-    password,
-    options:{
-     data:{full_name:fullName},
-     emailRedirectTo:window.location.origin+window.location.pathname
+ const btn = document.getElementById("submitBtn");
+
+ btn.disabled = true;
+ btn.textContent = "Please wait...";
+
+ try {
+
+  if (authMode === "signup") {
+
+   const {data, error} = await supabaseClient.auth.signUp({
+    email: email,
+    password: password,
+    options: {
+     data: {
+      full_name: fullName
+     },
+     emailRedirectTo: window.location.origin + window.location.pathname
     }
    });
-   if(error) throw error;
-   showMessage("Account created! Please check your email and verify your address before logging in.","success");
 
-  }else if(authMode==="login"){
-   const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});
-   if(error) throw error;
-   await saveProfile(data.user);
-   showMessage("Login successful! Welcome to EditoCreation.","success");
-   setTimeout(closeAuth,1000);
+   if (error) throw error;
 
-  }else if(authMode==="forgot"){
-   const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{
-    redirectTo:window.location.origin+window.location.pathname
+   if (data.session) {
+    await saveProfile(data.user);
+    showMessage("Account created successfully!", "success");
+   } else {
+    showMessage("Account created! Please check your email and verify your address before logging in.", "success");
+   }
+
+  } else if (authMode === "login") {
+
+   const {data, error} = await supabaseClient.auth.signInWithPassword({
+    email: email,
+    password: password
    });
-   if(error) throw error;
-   showMessage("If the email is registered, a password reset link will be sent.","success");
+
+   if (error) throw error;
+
+   await saveProfile(data.user);
+
+   showMessage("Login successful! Welcome to EditoCreation.", "success");
+
+   setTimeout(closeAuth, 1000);
+
+  } else if (authMode === "forgot") {
+
+   const {error} = await supabaseClient.auth.resetPasswordForEmail(email, {
+    redirectTo: window.location.origin + window.location.pathname
+   });
+
+   if (error) throw error;
+
+   showMessage("If the email is registered, a password reset link will be sent.", "success");
   }
- }catch(error){
-  showMessage(error.message || "Something went wrong. Please try again.","error");
- }finally{
-  btn.disabled=false;
-  btn.textContent=authMode==="signup"?"Create Account":authMode==="forgot"?"Send Reset Link":"Login";
+
+ } catch (error) {
+
+  showMessage(error.message || "Something went wrong. Please try again.", "error");
+
+ } finally {
+
+  btn.disabled = false;
+
+  btn.textContent =
+   authMode === "signup" ? "Create Account" :
+   authMode === "forgot" ? "Send Reset Link" :
+   "Login";
  }
 });
 
-async function saveProfile(user){
- if(!user) return;
- const fullName=user.user_metadata?.full_name || "";
- const {error}=await supabaseClient.from("profiles").upsert({
-  id:user.id,
-  full_name:fullName
- },{onConflict:"id"});
- if(error) console.error("Profile save error:",error.message);
-}
+async function saveProfile(user) {
 
-async function updateUI(user){
- const loginBtn=document.getElementById("loginBtn");
- const userArea=document.getElementById("userArea");
- if(user){
-  loginBtn.style.display="none";
-  userArea.style.display="flex";
-  document.getElementById("userEmail").textContent=user.email;
- }else{
-  loginBtn.style.display="inline-block";
-  userArea.style.display="none";
+ if (!user) return;
+
+ const fullName = user.user_metadata?.full_name || "";
+
+ const {error} = await supabaseClient.from("profiles").upsert({
+  id: user.id,
+  full_name: fullName
+ }, {
+  onConflict: "id"
+ });
+
+ if (error) {
+  console.error("Profile save error:", error.message);
  }
 }
 
-async function logout(){
- const {error}=await supabaseClient.auth.signOut();
- if(error){alert(error.message);return;}
+function updateUI(user) {
+
+ const loginBtn = document.getElementById("loginBtn");
+ const userArea = document.getElementById("userArea");
+
+ if (user) {
+
+  loginBtn.style.display = "none";
+  userArea.style.display = "flex";
+
+  document.getElementById("userEmail").textContent = user.email || "";
+
+ } else {
+
+  loginBtn.style.display = "inline-block";
+  userArea.style.display = "none";
+ }
+}
+
+async function logout() {
+
+ const {error} = await supabaseClient.auth.signOut();
+
+ if (error) {
+  alert(error.message);
+  return;
+ }
+
  updateUI(null);
  alert("You have logged out.");
 }
 
-supabaseClient.auth.onAuthStateChange((event,session)=>{
+supabaseClient.auth.onAuthStateChange((event, session) => {
+
  updateUI(session?.user || null);
- if(event==="PASSWORD_RECOVERY"){
-  const newPassword=prompt("Enter your new password (at least 6 characters):");
-  if(newPassword && newPassword.length>=6){
-   supabaseClient.auth.updateUser({password:newPassword})
-    .then(({error})=>alert(error?"Error: "+error.message:"Password updated successfully."));
+
+ if (event === "PASSWORD_RECOVERY") {
+
+  const newPassword = prompt("Enter your new password (at least 6 characters):");
+
+  if (newPassword && newPassword.length >= 6) {
+
+   supabaseClient.auth.updateUser({
+    password: newPassword
+   }).then(({error}) => {
+
+    alert(
+     error
+      ? "Error: " + error.message
+      : "Password updated successfully."
+    );
+
+   });
   }
  }
 });
 
-(async()=>{
- const {data}=await supabaseClient.auth.getSession();
- updateUI(data.session?.user || null);
+(async function() {
+
+ try {
+
+  const {data, error} = await supabaseClient.auth.getSession();
+
+  if (error) throw error;
+
+  updateUI(data.session?.user || null);
+
+ } catch (error) {
+
+  console.error("Session error:", error.message);
+  updateUI(null);
+
+ }
 })();
 
-function comingSoon(name){
- alert(name+" is coming soon!");
+function comingSoon(name) {
+ alert(name + " is coming soon!");
 }
 </script>
+
 </body>
 </html>
-
-
-
