@@ -18,6 +18,7 @@ html{scroll-behavior:smooth}
 --border:#EAE6F1;
 }
 body{font-family:Arial,sans-serif;background:#fff;color:var(--text);overflow-x:hidden}
+
 nav{
 min-height:75px;display:flex;align-items:center;
 justify-content:space-between;padding:15px 7%;
@@ -30,6 +31,7 @@ background:white;position:sticky;top:0;z-index:100;
 .nav-links a{text-decoration:none;color:#393442;font-size:14px;font-weight:bold}
 .nav-links a:hover{color:var(--primary)}
 .nav-btn{background:var(--primary);color:white!important;padding:12px 20px;border-radius:9px}
+
 .hero{
 text-align:center;padding:110px 20px 100px;
 background:radial-gradient(ellipse at 50% 0%,#eee8ff 0%,transparent 65%),#faf9fd;
@@ -49,6 +51,7 @@ font-size:14px;font-weight:bold;transition:.25s;border:0;cursor:pointer;
 }
 .btn:hover{background:#5030BB;transform:translateY(-2px)}
 .hero-note{margin-top:22px;color:#999;font-size:12px}
+
 .section{padding:85px 7%}
 .section-heading{text-align:center;margin-bottom:45px}
 .section-heading .tag{margin-bottom:17px}
@@ -62,6 +65,7 @@ font-size:14px;font-weight:bold;transition:.25s;border:0;cursor:pointer;
 .card p{color:var(--gray);font-size:13px;line-height:1.7;min-height:43px}
 .tool-btn{display:inline-block;margin-top:22px;padding:11px 17px;background:var(--light);color:var(--primary);border:1px solid #ded3ff;border-radius:8px;font-weight:bold;font-size:12px;cursor:pointer}
 .tool-btn:hover{background:var(--primary);color:white}
+
 footer{background:#211D2B;color:white;padding:55px 7% 25px}
 .footer-content{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:25px}
 footer .logo span{color:#AA91FF}
@@ -70,19 +74,45 @@ footer p{color:#aaa;font-size:13px;margin-top:12px}
 .footer-links a{color:#ccc;text-decoration:none;font-size:13px}
 .copyright{text-align:center;border-top:1px solid #393442;margin-top:35px;padding-top:22px;color:#888;font-size:12px}
 
+/* WEBSITE ENTRY GATE */
+#siteContent{display:none}
+#siteContent.unlocked{display:block}
+
 /* Authentication */
 .auth-overlay{
-display:none;position:fixed;inset:0;background:rgba(20,15,35,.65);
-z-index:500;align-items:center;justify-content:center;padding:18px;
+display:none;position:fixed;inset:0;
+background:rgba(20,15,35,.72);
+z-index:500;align-items:center;
+justify-content:center;padding:18px;
 }
 .auth-overlay.show{display:flex}
 .auth-box{
-background:white;width:100%;max-width:420px;padding:30px;
-border-radius:17px;position:relative;max-height:90vh;overflow-y:auto;
+background:white;width:100%;max-width:420px;
+padding:30px;border-radius:17px;
+position:relative;max-height:90vh;overflow-y:auto;
+box-shadow:0 20px 70px rgba(0,0,0,.18);
 }
 .auth-box h2{font-size:25px;margin-bottom:8px}
 .auth-desc{font-size:13px;color:var(--gray);margin-bottom:23px;line-height:1.6}
-.close-btn{position:absolute;right:17px;top:15px;border:0;background:none;font-size:25px;cursor:pointer;color:#777}
+.close-btn{
+position:absolute;right:17px;top:15px;
+border:0;background:none;font-size:25px;
+cursor:pointer;color:#777;
+}
+.auth-overlay.entry-gate .close-btn{display:none}
+
+.auth-brand{
+text-align:center;margin-bottom:25px;
+}
+.auth-brand .logo{font-size:25px}
+.auth-brand h2{
+font-size:21px;color:var(--text);margin-top:17px;
+}
+.auth-brand p{
+font-size:12px;color:var(--gray);margin-top:7px;
+letter-spacing:1px;
+}
+
 .auth-box label{display:block;font-size:13px;font-weight:bold;margin:15px 0 7px}
 .auth-box input{
 width:100%;padding:13px;border:1px solid var(--border);
@@ -90,15 +120,26 @@ border-radius:8px;font-size:14px;outline:none;
 }
 .auth-box input:focus{border-color:var(--primary)}
 .auth-submit{width:100%;margin-top:20px}
+.auth-submit:disabled{opacity:.65;cursor:wait}
+
 .auth-switch{text-align:center;font-size:13px;margin-top:18px;color:var(--gray)}
 .auth-switch a,.forgot-link{color:var(--primary);font-weight:bold;cursor:pointer;text-decoration:none}
 .forgot-link{display:block;text-align:right;font-size:12px;margin-top:12px}
-.auth-message{font-size:13px;line-height:1.6;margin-top:15px;display:none;padding:11px;border-radius:8px}
+
+.auth-message{
+font-size:13px;line-height:1.6;margin-top:15px;
+display:none;padding:11px;border-radius:8px;
+}
 .auth-message.success{display:block;background:#eaf8ef;color:#176b36}
 .auth-message.error{display:block;background:#fff0f0;color:#a52828}
+
 #userArea{display:flex;align-items:center;gap:12px}
 #userEmail{font-size:12px;color:var(--gray);max-width:120px;overflow:hidden;text-overflow:ellipsis}
-.secondary-btn{background:var(--light);color:var(--primary);padding:10px 14px;border:0;border-radius:8px;font-weight:bold;cursor:pointer}
+.secondary-btn{
+background:var(--light);color:var(--primary);
+padding:10px 14px;border:0;border-radius:8px;
+font-weight:bold;cursor:pointer;
+}
 
 @media(max-width:650px){
 nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
@@ -118,12 +159,15 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 
 <body>
 
+<!-- MAIN WEBSITE: LOCKED UNTIL LOGIN -->
+<div id="siteContent">
+
 <nav>
 <div class="logo">EDITO<span>CREATION.</span></div>
+
 <div class="nav-links">
 <a href="#home">Home</a>
 <a href="#tools">Tools</a>
-<a href="#" class="nav-btn" id="loginBtn" onclick="openAuth('login');return false">Login</a>
 
 <div id="userArea" style="display:none">
 <span id="userEmail"></span>
@@ -230,15 +274,28 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <div class="copyright">© 2026 EDITOCREATION. All rights reserved.</div>
 </footer>
 
-<!-- Authentication popup -->
-<div class="auth-overlay" id="authOverlay" onclick="outsideClose(event)">
+</div>
+<!-- END MAIN WEBSITE -->
+
+
+<!-- LOGIN / SIGNUP ENTRY GATE -->
+<div class="auth-overlay show entry-gate" id="authOverlay">
+
 <div class="auth-box">
+
 <button class="close-btn" onclick="closeAuth()">×</button>
+
+<div class="auth-brand">
 <div class="logo">EDITO<span>CREATION.</span></div>
+<h2 id="authTitle">Welcome to EditoCreation</h2>
+<p>CREATE. DESIGN. INSPIRE.</p>
+</div>
 
 <div id="authFormArea">
-<h2 id="authTitle">Welcome Back</h2>
-<p class="auth-desc" id="authDesc">Login to your EditoCreation account.</p>
+
+<p class="auth-desc" id="authDesc">
+Login to your EditoCreation account and explore your creative workspace.
+</p>
 
 <form id="authForm">
 
@@ -256,20 +313,26 @@ nav{padding:15px 5%;flex-wrap:wrap;gap:15px}
 <a class="forgot-link" id="forgotLink" onclick="openAuth('forgot')">Forgot Password?</a>
 
 <button class="btn auth-submit" type="submit" id="submitBtn">Login</button>
+
 </form>
 
 <div class="auth-message" id="authMessage" role="status"></div>
 
 <p class="auth-switch" id="authSwitch">
-Don't have an account? <a onclick="openAuth('signup')">Create Account</a>
+Don't have an account?
+<a onclick="openAuth('signup')">Create Account</a>
 </p>
+
 </div>
 </div>
 </div>
+
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script>
+
+// SUPABASE CONFIGURATION
 const SUPABASE_URL = "https://tvntiyfnexgcwsjjykvi.supabase.co";
 const SUPABASE_KEY = "sb_publishable_Doea9bSemCAl4iqIxDPAEQ_f4NzTjHB";
 
@@ -284,11 +347,17 @@ const supabaseClient = window.supabase.createClient(
 );
 
 let authMode = "login";
+let currentUser = null;
 
+
+// AUTHENTICATION MODAL
 function openAuth(mode) {
+
  authMode = mode;
 
- document.getElementById("authOverlay").classList.add("show");
+ const overlay = document.getElementById("authOverlay");
+ overlay.classList.add("show");
+
  document.getElementById("authFormArea").style.display = "block";
 
  const message = document.getElementById("authMessage");
@@ -304,6 +373,7 @@ function openAuth(mode) {
  const password = document.getElementById("password");
 
  nameField.style.display = mode === "signup" ? "block" : "none";
+
  document.getElementById("fullName").required = mode === "signup";
 
  forgot.style.display = mode === "login" ? "block" : "none";
@@ -314,13 +384,15 @@ function openAuth(mode) {
  password.value = "";
 
  if (mode === "signup") {
-  title.textContent = "Create Account";
+
+  title.textContent = "Create Your Account";
   desc.textContent = "Join EditoCreation and start creating.";
   submit.textContent = "Create Account";
 
   sw.innerHTML = `Already have an account? <a onclick="openAuth('login')">Login</a>`;
 
  } else if (mode === "forgot") {
+
   title.textContent = "Reset Password";
   desc.textContent = "Enter your email to receive a password reset link.";
   submit.textContent = "Send Reset Link";
@@ -328,33 +400,76 @@ function openAuth(mode) {
   sw.innerHTML = `<a onclick="openAuth('login')">Back to Login</a>`;
 
  } else {
-  title.textContent = "Welcome Back";
+
+  title.textContent = "Welcome to EditoCreation";
   desc.textContent = "Login to your EditoCreation account.";
   submit.textContent = "Login";
 
   sw.innerHTML = `Don't have an account? <a onclick="openAuth('signup')">Create Account</a>`;
+
  }
+
 }
 
+
+// CLOSE AUTH ONLY WHEN LOGGED IN
 function closeAuth() {
- document.getElementById("authOverlay").classList.remove("show");
+
+ if (!currentUser) return;
+
+ document.getElementById("authOverlay")
+  .classList.remove("show", "entry-gate");
+
 }
+
 
 function outsideClose(e) {
+
  if (e.target.id === "authOverlay") {
   closeAuth();
  }
+
 }
 
+
+// AUTH MESSAGES
 function showMessage(message, type) {
+
  const box = document.getElementById("authMessage");
 
  box.textContent = message;
  box.className = "auth-message " + type;
  box.style.display = "block";
+
 }
 
-document.getElementById("authForm").addEventListener("submit", async function(e) {
+
+// SAVE USER PROFILE
+async function saveProfile(user) {
+
+ if (!user) return;
+
+ const fullName = user.user_metadata?.full_name || "";
+
+ const {error} = await supabaseClient
+  .from("profiles")
+  .upsert({
+   id: user.id,
+   full_name: fullName
+  }, {
+   onConflict: "id"
+  });
+
+ if (error) {
+  console.error("Profile save error:", error.message);
+ }
+
+}
+
+
+// LOGIN / SIGNUP / FORGOT PASSWORD
+document.getElementById("authForm")
+.addEventListener("submit", async function(e) {
 
  e.preventDefault();
 
@@ -372,54 +487,82 @@ document.getElementById("authForm").addEventListener("submit", async function(e)
   if (authMode === "signup") {
 
    const {data, error} = await supabaseClient.auth.signUp({
+
     email: email,
     password: password,
+
     options: {
      data: {
       full_name: fullName
      },
+
      emailRedirectTo: window.location.origin + window.location.pathname
     }
+
    });
 
    if (error) throw error;
 
-   if (data.session) {
+   if (data.session && data.user) {
+
     await saveProfile(data.user);
-    showMessage("Account created successfully!", "success");
+
+    showMessage("Account created successfully! Welcome to EditoCreation.", "success");
+
    } else {
-    showMessage("Account created! Please check your email and verify your address before logging in.", "success");
+
+    showMessage(
+     "Account created! Please check your email and verify your address. After verification, return here and login.",
+     "success"
+    );
+
    }
 
   } else if (authMode === "login") {
 
    const {data, error} = await supabaseClient.auth.signInWithPassword({
+
     email: email,
     password: password
+
    });
 
    if (error) throw error;
+
+   if (!data.user) {
+    throw new Error("Unable to verify your account. Please try again.");
+   }
 
    await saveProfile(data.user);
 
    showMessage("Login successful! Welcome to EditoCreation.", "success");
 
-   setTimeout(closeAuth, 1000);
+   updateUI(data.user);
 
   } else if (authMode === "forgot") {
 
-   const {error} = await supabaseClient.auth.resetPasswordForEmail(email, {
-    redirectTo: window.location.origin + window.location.pathname
-   });
+   const {error} = await supabaseClient.auth.resetPasswordForEmail(
+    email,
+    {
+     redirectTo: window.location.origin + window.location.pathname
+    }
+   );
 
    if (error) throw error;
 
-   showMessage("If the email is registered, a password reset link will be sent.", "success");
+   showMessage(
+    "If the email is registered, a password reset link will be sent.",
+    "success"
+   );
+
   }
 
  } catch (error) {
 
-  showMessage(error.message || "Something went wrong. Please try again.", "error");
+  showMessage(
+   error.message || "Something went wrong. Please try again.",
+   "error"
+  );
 
  } finally {
 
@@ -429,46 +572,48 @@ document.getElementById("authForm").addEventListener("submit", async function(e)
    authMode === "signup" ? "Create Account" :
    authMode === "forgot" ? "Send Reset Link" :
    "Login";
+
  }
+
 });
 
-async function saveProfile(user) {
 
- if (!user) return;
-
- const fullName = user.user_metadata?.full_name || "";
-
- const {error} = await supabaseClient.from("profiles").upsert({
-  id: user.id,
-  full_name: fullName
- }, {
-  onConflict: "id"
- });
-
- if (error) {
-  console.error("Profile save error:", error.message);
- }
-}
-
+// UPDATE WEBSITE VISIBILITY
 function updateUI(user) {
 
- const loginBtn = document.getElementById("loginBtn");
+ currentUser = user || null;
+
+ const siteContent = document.getElementById("siteContent");
+ const overlay = document.getElementById("authOverlay");
  const userArea = document.getElementById("userArea");
 
- if (user) {
+ if (currentUser) {
 
-  loginBtn.style.display = "none";
+  siteContent.classList.add("unlocked");
+
   userArea.style.display = "flex";
 
-  document.getElementById("userEmail").textContent = user.email || "";
+  document.getElementById("userEmail").textContent =
+   currentUser.email || "";
+
+  overlay.classList.remove("show", "entry-gate");
 
  } else {
 
-  loginBtn.style.display = "inline-block";
+  siteContent.classList.remove("unlocked");
+
   userArea.style.display = "none";
+
+  overlay.classList.add("show", "entry-gate");
+
+  openAuth("login");
+
  }
+
 }
 
+
+// LOGOUT
 async function logout() {
 
  const {error} = await supabaseClient.auth.signOut();
@@ -479,16 +624,22 @@ async function logout() {
  }
 
  updateUI(null);
- alert("You have logged out.");
+
+ window.scrollTo(0,0);
+
 }
 
+
+// AUTH STATE LISTENER
 supabaseClient.auth.onAuthStateChange((event, session) => {
 
  updateUI(session?.user || null);
 
  if (event === "PASSWORD_RECOVERY") {
 
-  const newPassword = prompt("Enter your new password (at least 6 characters):");
+  const newPassword = prompt(
+   "Enter your new password (at least 6 characters):"
+  );
 
   if (newPassword && newPassword.length >= 6) {
 
@@ -503,10 +654,19 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
     );
 
    });
+
+  } else if (newPassword !== null) {
+
+   alert("Password must contain at least 6 characters.");
+
   }
+
  }
+
 });
 
+
+// CHECK EXISTING LOGIN SESSION
 (async function() {
 
  try {
@@ -520,15 +680,21 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
  } catch (error) {
 
   console.error("Session error:", error.message);
+
   updateUI(null);
 
  }
+
 })();
 
+
+// TOOLS
 function comingSoon(name) {
  alert(name + " is coming soon!");
 }
+
 </script>
 
 </body>
 </html>
+
